@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>IELTS - School</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<nav>
+<div class="logo">School</div>
+<ul>
+<li><a href="index.html">Home</a></li>
+<li><a href="courses.html">Courses</a></li>
+<li><a href="lessons.html">Lessons</a></li>
+<li><a href="contact.html">Contact</a></li>
+</ul>
+</nav>
+
+<section class="section">
+<h2>IELTS Preparation</h2>
+
+<div class="cards">
+<div class="card"><h3>Writing Tasks</h3></div>
+<div class="card"><h3>Speaking Practice</h3></div>
+<div class="card"><h3>Reading Skills</h3></div>
+<div class="card"><h3>Listening Tips</h3></div>
+</div>
+
+</section>
+
+<footer>© School ESL</footer>
+
+</body>
+</html>
